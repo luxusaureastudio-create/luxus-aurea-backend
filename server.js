@@ -1015,6 +1015,49 @@ app.post('/api/create-checkout', verifyToken, async (req, res) => {
     }
 });
 
+// ==========================================
+// ROTTA API - ISCRIZIONE NEWSLETTER (BREVO)
+// ==========================================
+app.post('/api/newsletter-subscribe', async (req, res) => {
+    try {
+        const { email } = req.body;
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            return res.status(400).json({ error: "Email non valida." });
+        }
+        if (!process.env.BREVO_API_KEY) {
+            console.error("BREVO_API_KEY non configurata nel file .env.");
+            return res.status(500).json({ error: "Servizio iscrizione non configurato." });
+        }
+
+        const listId = parseInt(process.env.BREVO_LIST_ID, 10) || 3;
+
+        const risposta = await fetch('https://api.brevo.com/v3/contacts', {
+            method: 'POST',
+            headers: {
+                'api-key': process.env.BREVO_API_KEY,
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                email: email.toLowerCase().trim(),
+                listIds: [listId],
+                updateEnabled: true
+            })
+        });
+
+        if (!risposta.ok) {
+            const dettaglio = await risposta.text();
+            console.error(`Brevo ${risposta.status}: ${dettaglio}`);
+            return res.status(502).json({ error: "Errore durante l'iscrizione. Riprova più tardi." });
+        }
+
+        res.json({ success: true });
+    } catch (error) {
+        console.error("Errore iscrizione newsletter:", error.message);
+        res.status(500).json({ error: "Errore durante l'iscrizione." });
+    }
+});
+
 app.use(express.static(path.join(__dirname, 'frontend')));
 app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'frontend', 'index.html')));
 

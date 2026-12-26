@@ -243,6 +243,15 @@ resultsDiv.innerHTML = `
             <div style="text-align:center; margin-top:30px;">
                 <button onclick="salvaInArchivio()" style="background:#1e293b; color:white; padding:10px 20px; border:none; cursor:pointer; border-radius:8px;">SALVA IN ARCHIVIO</button>
             </div>
+
+            <div style="text-align:center; margin-top:25px; padding-top:20px; border-top:1px dashed #ccc;">
+                <p style="font-size:13px; color:#475569; margin-bottom:10px;">Vuoi ricevere le prossime guide CLP e gli aggiornamenti via email?</p>
+                <form onsubmit="iscrivitiNewsletter(event)" style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+                    <input type="email" id="newsletterEmail" placeholder="La tua email" required style="padding:8px 12px; border:1px solid #cbd5e1; border-radius:6px; min-width:220px;">
+                    <button type="submit" id="newsletterBtn" style="background:#b59a5b; color:white; padding:8px 20px; border:none; border-radius:6px; cursor:pointer; font-weight:bold;">ISCRIVIMI</button>
+                </form>
+                <p id="newsletterMsg" style="font-size:12px; margin-top:8px;"></p>
+            </div>
         </div>
     `;
 
@@ -253,6 +262,47 @@ resultsDiv.innerHTML = `
     const ctx = document.getElementById('chartPie').getContext('2d');
     window.myPieChart = new Chart(ctx, { type: 'doughnut', data: { labels: labelsGrafico, datasets: [{ data: datiGrafico, backgroundColor: colori }] }, options: { cutout: '70%', plugins: { legend: { display: false } } } });
     resultsDiv.scrollIntoView({ behavior: 'smooth' });
+}
+
+// --- ISCRIZIONE NEWSLETTER ---
+async function iscrivitiNewsletter(event) {
+    event.preventDefault();
+    const input = document.getElementById('newsletterEmail');
+    const msgDiv = document.getElementById('newsletterMsg');
+    const email = (input.value || '').trim();
+
+    if (!email || !email.includes('@')) {
+        msgDiv.innerText = 'Inserisci un indirizzo email valido.';
+        msgDiv.style.color = '#b91c1c';
+        return;
+    }
+
+    const btn = document.getElementById('newsletterBtn');
+    btn.disabled = true;
+    btn.innerText = 'INVIO...';
+
+    try {
+        const res = await fetch(`${BASE_URL}/api/newsletter-subscribe`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email })
+        });
+        const data = await res.json();
+        if (res.ok) {
+            msgDiv.innerText = '✅ Iscrizione completata! Controlla la tua email.';
+            msgDiv.style.color = 'green';
+            input.value = '';
+        } else {
+            msgDiv.innerText = 'Errore: ' + (data.error || 'Riprova più tardi.');
+            msgDiv.style.color = '#b91c1c';
+        }
+    } catch (err) {
+        msgDiv.innerText = 'Errore di connessione. Riprova più tardi.';
+        msgDiv.style.color = '#b91c1c';
+    } finally {
+        btn.disabled = false;
+        btn.innerText = 'ISCRIVIMI';
+    }
 }
 
 // --- SALVATAGGIO IN ARCHIVIO ---

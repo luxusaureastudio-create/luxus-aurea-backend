@@ -1,0 +1,3351 @@
+[
+  {
+    "name": "(Ethoxymethoxy)-cyclododecane",
+    "cas_numbers": [
+      "58567-11-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1,2,3,4-Tetrahydro-4-methylquinoline",
+    "cas_numbers": [
+      "19343-78-3"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(1,2,3,4,5,6,7,8 Octahydro-2,3,8,8-tetramethyl-2-naphthalenyl) ethanone (OTNE)",
+    "cas_numbers": [
+      "54464-57-2",
+      "54464-59-4",
+      "68155-66-8",
+      "68155-67-9"
+    ],
+    "ifra_standard_type": null,
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(2,2,6-Trimethylcyclohexyl)-3-hexanol",
+    "cas_numbers": [
+      "70788-30-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(2,2,6-Trimethylcyclohexyl)-3-pentanol",
+    "cas_numbers": [
+      "60241-53-4",
+      "60241-52-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(2,4,4,5,5-Pentamethyl-1-cyclopenten-1-yl)ethan-1-one",
+    "cas_numbers": [
+      "13144-88-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(2-tert.-Butyl cyclohexyloxy)-2-butanol",
+    "cas_numbers": [
+      "139504-68-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-(5,5-Dimethyl-1-cyclohexen-1-yl)pent-4-en-1-one",
+    "cas_numbers": [
+      "56973-85-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "1-Octen-3-yl acetate",
+    "cas_numbers": [
+      "2442-10-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,2-Dichloro-1-methylcyclopropylbenzene",
+    "cas_numbers": [
+      "3591-42-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,2-Dimethyl-3-(3-tolyl)propan-1-ol",
+    "cas_numbers": [
+      "103694-68-4"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 8.6,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,4,4,7-Tetramethyl-6-octen-3-one",
+    "cas_numbers": [
+      "74338-72-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,4-Dienals",
+    "cas_numbers": [
+      "764-40-9",
+      "142-83-6",
+      "80466-34-8",
+      "5910-85-0",
+      "30361-28-5",
+      "6750-03-4",
+      "2363-88-4",
+      "13162-46-4",
+      "21662-16-8",
+      "25152-84-5",
+      "30361-29-6",
+      "4313-03-5",
+      "20432-40-0",
+      "4488-48-6",
+      "5577-44-6",
+      "5910-87-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "47",
+    "publication_year": "2013",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,4-Dihydroxy-3-methylbenzaldehyde",
+    "cas_numbers": [
+      "6248-20-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,4-Dodecadien-1-ol, (2E, 4E)",
+    "cas_numbers": [
+      "18485-38-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "48",
+    "publication_year": "2015",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,4-Hexadien-1-ol",
+    "cas_numbers": [
+      "111-28-4",
+      "17102-64-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "48",
+    "publication_year": "2015",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,5-Octadien-4-one, 5,6,7-trimethyl-, (2E)-",
+    "cas_numbers": [
+      "358331-95-0",
+      "357650-26-1",
+      "847144-75-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,6,10-Trimethylundeca-5,9-dien-1-ol",
+    "cas_numbers": [
+      "24048-14-4",
+      "185019-19-6",
+      "58001-88-0",
+      "58001-87-9",
+      "1373932-23-0",
+      "1018832-07-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2,6,6-Trimethylcyclohex-1,3-dienyl methanal",
+    "cas_numbers": [
+      "116-26-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Cyclohexylidene-2-ortho-tolylacetonitrile",
+    "cas_numbers": [
+      "916887-53-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 66.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Ethoxy-4-methylphenol",
+    "cas_numbers": [
+      "2563-07-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 4.2,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Heptylidene cyclopentan-1-one",
+    "cas_numbers": [
+      "39189-74-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Hexenal",
+    "cas_numbers": [
+      "505-57-7",
+      "6728-26-3",
+      "16635-54-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Hexylidenecyclohexan-1-one",
+    "cas_numbers": [
+      "16429-07-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Methoxy-4-methylphenol",
+    "cas_numbers": [
+      "93-51-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Methoxy-4-propylphenol",
+    "cas_numbers": [
+      "2785-87-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Methyl-2-pentenal",
+    "cas_numbers": [
+      "623-36-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Nonyn-1-al dimethyl acetal",
+    "cas_numbers": [
+      "13257-44-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Octen-4-one",
+    "cas_numbers": [
+      "4643-27-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Pentylidene cyclohexanone",
+    "cas_numbers": [
+      "25677-40-1"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "2-Phenylpropionaldehyde",
+    "cas_numbers": [
+      "93-53-8",
+      "1340-11-0",
+      "34713-70-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3 and 4-(4-Hydroxy-4-methylpentyl)-3-cyclohexene-1-carboxaldehyde (HMPCC)",
+    "cas_numbers": [
+      "31906-04-4",
+      "51414-25-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,3-Dimethyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)-4-penten-2-ol",
+    "cas_numbers": [
+      "107898-54-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,4,5,6,6-Pentamethylhept-3-en-2-one",
+    "cas_numbers": [
+      "81786-74-5",
+      "81786-73-4",
+      "86115-11-9",
+      "81786-75-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,6,7-Trimethyl-2,6-octadienal",
+    "cas_numbers": [
+      "1891-67-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 80.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,7-Dimethyl-2,6-nonadien-1-al",
+    "cas_numbers": [
+      "41448-29-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,7-Dimethyl-2-octen-1-ol",
+    "cas_numbers": [
+      "40607-48-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3,7-Dimethyl-3,6-octadienal",
+    "cas_numbers": [
+      "55722-59-3",
+      "1754-00-3",
+      "72203-98-6",
+      "72203-97-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-(m-tert-Butylphenyl)-2-methylpropionaldehyde (m-BMHCA)",
+    "cas_numbers": [
+      "62518-65-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 64.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Acetyl-2,5-dimethylfuran",
+    "cas_numbers": [
+      "10599-70-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Bromo-1,7,7-trimethylbicyclo[2.2.1]heptane-2-one",
+    "cas_numbers": [
+      "76-29-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Methyl-2(3)-nonenenitrile",
+    "cas_numbers": [
+      "53153-66-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Methyl-2-(pentyloxy)cyclopent-2-en-1-one",
+    "cas_numbers": [
+      "68922-13-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Methyl-5-phenylpent-2-enenitrile",
+    "cas_numbers": [
+      "53243-60-0",
+      "53243-59-7",
+      "93893-89-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Octen-2-one",
+    "cas_numbers": [
+      "1669-44-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Phenylbutanal",
+    "cas_numbers": [
+      "16251-77-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 9.6,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "3-Propylidenephthalide",
+    "cas_numbers": [
+      "17369-59-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4,6-Dimethyl-8-tert-butylcoumarin",
+    "cas_numbers": [
+      "17874-34-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4,8-Dimethyl-4,9-decadienal",
+    "cas_numbers": [
+      "71077-31-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-(4-Hydroxyphenyl)butan-2-one",
+    "cas_numbers": [
+      "5471-51-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-(Isopropyl)-.beta.-methylcyclohexanethanol",
+    "cas_numbers": [
+      "67634-03-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 20.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-Hydroxy-2,5-dimethyl-3(2H)-furanone",
+    "cas_numbers": [
+      "3658-77-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-Methoxy-alpha-methylbenzenepropanal",
+    "cas_numbers": [
+      "5462-06-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-Methyl-1-propan-2-ylbicyclo[2.2.2]oct-2-ene-8-carboxylate",
+    "cas_numbers": [
+      "68966-86-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-Methyl-7-ethoxycoumarin",
+    "cas_numbers": [
+      "87-05-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-Phenyl-3-buten-2-ol",
+    "cas_numbers": [
+      "17488-65-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "4-tert-Butylcyclohexanone",
+    "cas_numbers": [
+      "98-53-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 58.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "5,9-Dimethyl-4,8-decadienal",
+    "cas_numbers": [
+      "762-26-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "5-(2,2,3-Trimethyl-3-cyclopentenyl)-3-methylpentan-2-ol",
+    "cas_numbers": [
+      "65113-99-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "5-Hexen-1-yl 2-methylbutanoate",
+    "cas_numbers": [
+      "155514-23-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "6,7-Dihydro-1,1,2,3,3-pentamethyl-4(5H)-indanone (DPMI)",
+    "cas_numbers": [
+      "33704-61-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 9.4,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "6-Hydroxy-2,6-dimethylheptanal",
+    "cas_numbers": [
+      "62439-42-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "6-Isopropyl-2-decalol",
+    "cas_numbers": [
+      "34131-99-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "6-Methyl-3,5-heptadien-2-one",
+    "cas_numbers": [
+      "1604-28-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "6-Methylcoumarin",
+    "cas_numbers": [
+      "92-48-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "7-Methoxy-3,7-dimethyloct-1-ene",
+    "cas_numbers": [
+      "53767-86-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 0.1,
+    "cat12_status": "RESTRICTED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "7-Methoxycoumarin",
+    "cas_numbers": [
+      "531-59-9"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "7-Methylcoumarin",
+    "cas_numbers": [
+      "2445-83-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Acetic acid, anhydride, reaction products with 1,5,10-Trimethyl-1,5,9-",
+    "cas_numbers": [
+      "144020-22-4",
+      "28371-99-5",
+      "28371-99-5",
+      "144020-22-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Acetyl ethyl tetramethyl tetralin (AETT)",
+    "cas_numbers": [
+      "88-29-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Acetyl hexamethyl indan (AHMI)",
+    "cas_numbers": [
+      "15323-35-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Acetyl isovaleryl",
+    "cas_numbers": [
+      "13706-86-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Acetylated Vetiver oil",
+    "cas_numbers": [
+      "84082-84-8",
+      "68917-34-0",
+      "73246-97-6",
+      "62563-80-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Alantroot oil",
+    "cas_numbers": [
+      "97676-35-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Allyl 3-cyclohexylpropionate",
+    "cas_numbers": [
+      "2705-87-5"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Allyl esters",
+    "cas_numbers": [],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Allyl heptine carbonate",
+    "cas_numbers": [
+      "73157-43-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Allyl isothiocyanate",
+    "cas_numbers": [
+      "57-06-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Allyl phenoxyacetate",
+    "cas_numbers": [
+      "7493-74-5",
+      "863306-60-9"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 52.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Amylcyclopentenone",
+    "cas_numbers": [
+      "25564-22-1"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Angelica root oil",
+    "cas_numbers": [
+      "8015-64-3",
+      "84775-41-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Anisyl alcohol",
+    "cas_numbers": [
+      "105-13-5",
+      "1331-81-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 14.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Anisylidene acetone",
+    "cas_numbers": [
+      "943-88-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzaldehyde",
+    "cas_numbers": [
+      "100-52-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzene",
+    "cas_numbers": [
+      "71-43-2"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzyl alcohol",
+    "cas_numbers": [
+      "100-51-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzyl benzoate",
+    "cas_numbers": [
+      "120-51-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzyl cinnamate",
+    "cas_numbers": [
+      "103-41-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzyl cyanide",
+    "cas_numbers": [
+      "140-29-4"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzyl salicylate",
+    "cas_numbers": [
+      "118-58-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Benzylidene acetone",
+    "cas_numbers": [
+      "122-57-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Bergamot oil expressed",
+    "cas_numbers": [
+      "8007-75-8",
+      "89957-91-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Birch wood pyrolysate",
+    "cas_numbers": [
+      "8001-88-5",
+      "68917-50-0",
+      "84012-15-7",
+      "85251-66-7",
+      "85940-29-0",
+      "91745-85-6"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "47",
+    "publication_year": "2013",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Bitter orange peel oil expressed",
+    "cas_numbers": [
+      "68916-04-1",
+      "72968-50-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Boldo oil",
+    "cas_numbers": [
+      "8022-81-9",
+      "84649-96-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Bromostyrene",
+    "cas_numbers": [
+      "103-64-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cade oil",
+    "cas_numbers": [
+      "8013-10-3",
+      "90046-02-9"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "47",
+    "publication_year": "2013",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Carvomenthone",
+    "cas_numbers": [
+      "499-70-7",
+      "59471-80-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Carvone",
+    "cas_numbers": [
+      "99-49-0",
+      "2244-16-8",
+      "6485-40-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 17.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Carvone oxide",
+    "cas_numbers": [
+      "33204-74-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Carvyl acetate",
+    "cas_numbers": [
+      "97-42-7",
+      "1205-42-1",
+      "1134-95-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cedrene",
+    "cas_numbers": [
+      "11028-42-5",
+      "469-61-4",
+      "546-28-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Chenopodium oil",
+    "cas_numbers": [
+      "8006-99-3",
+      "8024-11-1",
+      "89997-47-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cinnamic alcohol",
+    "cas_numbers": [
+      "104-54-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cinnamic aldehyde",
+    "cas_numbers": [
+      "104-55-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cinnamic aldehyde dimethyl acetal",
+    "cas_numbers": [
+      "4364-06-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cinnamyl nitrile",
+    "cas_numbers": [
+      "1885-38-7",
+      "4360-47-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cinnamylidene acetone",
+    "cas_numbers": [
+      "4173-44-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Citral",
+    "cas_numbers": [
+      "5392-40-5",
+      "141-27-5",
+      "106-26-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Citronellal",
+    "cas_numbers": [
+      "106-23-0",
+      "5949-05-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Citronellol",
+    "cas_numbers": [
+      "106-22-9",
+      "1117-61-9",
+      "26489-01-0",
+      "6812-78-8",
+      "141-25-3",
+      "7540-51-4"
+    ],
+    "ifra_standard_type": null,
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Citronellyl acetate",
+    "cas_numbers": [
+      "150-84-5",
+      "67601-05-2",
+      "141-11-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Citrus oils and other furocoumarins containing essential oils",
+    "cas_numbers": [],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Colophony",
+    "cas_numbers": [
+      "8050-09-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Costus root oil, absolute and concrete",
+    "cas_numbers": [
+      "8023-88-9",
+      "90106-55-1"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Coumarin",
+    "cas_numbers": [
+      "91-64-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 33.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cumin oil",
+    "cas_numbers": [
+      "8014-13-9",
+      "84775-51-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cuminaldehyde",
+    "cas_numbers": [
+      "122-03-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclamen alcohol",
+    "cas_numbers": [
+      "4756-19-8"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "4",
+    "publication_year": "1980",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclamen aldehyde",
+    "cas_numbers": [
+      "103-95-7"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclohexadecanone",
+    "cas_numbers": [
+      "2550-52-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclohexadecenone",
+    "cas_numbers": [
+      "3100-36-5",
+      "88642-03-9",
+      "5365-06-0",
+      "2550-59-6",
+      "5120-20-7",
+      "854373-71-0",
+      "854373-70-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclohexanemethanol, 2,4-dimethyl-",
+    "cas_numbers": [
+      "68480-15-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 0.0013,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Cyclopentadecanolide",
+    "cas_numbers": [
+      "106-02-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Dibenzyl ether",
+    "cas_numbers": [
+      "103-50-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 0.24,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Diethyl maleate",
+    "cas_numbers": [
+      "141-05-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Dihydrocoumarin",
+    "cas_numbers": [
+      "119-84-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Dimethyl citraconate",
+    "cas_numbers": [
+      "617-54-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Dimethyl octenone",
+    "cas_numbers": [
+      "2550-11-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Dimethylcyclohex-3-ene-1-carbaldehyde (mixed isomers)",
+    "cas_numbers": [
+      "68737-61-1",
+      "68039-49-6",
+      "68039-48-5",
+      "27939-60-2",
+      "67801-65-4",
+      "36635-35-5",
+      "68084-52-6",
+      "35145-02-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Diphenylamine",
+    "cas_numbers": [
+      "122-39-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Esters of 2-Nonynoic acid (except Methyl octine carbonate)",
+    "cas_numbers": [
+      "10031-92-2",
+      "111-80-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Esters of 2-Octynoic acid (except Methyl heptine carbonate)",
+    "cas_numbers": [
+      "10484-32-9",
+      "10519-20-7",
+      "111-12-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Estragole",
+    "cas_numbers": [
+      "140-67-0",
+      "1407-27-8",
+      "77525-18-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ethyl acrylate",
+    "cas_numbers": [
+      "140-88-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ethyl and Methyl furaneol",
+    "cas_numbers": [
+      "27538-09-6",
+      "27538-10-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ethyl isopropyl bicycloheptene-2-carboxylate",
+    "cas_numbers": [
+      "116044-44-1",
+      "116126-82-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ethylene glycol monoethyl ether and its acetate",
+    "cas_numbers": [
+      "110-80-5",
+      "111-15-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ethylene glycol monomethyl ether and its acetate",
+    "cas_numbers": [
+      "109-86-4",
+      "110-49-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Eugenol",
+    "cas_numbers": [
+      "97-53-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Farnesal",
+    "cas_numbers": [
+      "19317-11-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Farnesol",
+    "cas_numbers": [
+      "4602-84-0",
+      "106-28-5",
+      "3790-71-4",
+      "16106-95-9",
+      "3879-60-5"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Fig leaf absolute",
+    "cas_numbers": [
+      "68916-52-9",
+      "90028-74-3"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Furfural",
+    "cas_numbers": [
+      "98-01-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Furfuryl alcohol",
+    "cas_numbers": [
+      "98-00-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "48",
+    "publication_year": "2015",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Furfurylidene acetone",
+    "cas_numbers": [
+      "623-15-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Geraniol",
+    "cas_numbers": [
+      "106-24-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Geranyl nitrile",
+    "cas_numbers": [
+      "5146-66-7",
+      "5585-39-7",
+      "31983-27-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Grapefruit oil expressed",
+    "cas_numbers": [
+      "8016-20-4",
+      "90045-43-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hexahydrocoumarin",
+    "cas_numbers": [
+      "700-82-3"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hexyl salicylate",
+    "cas_numbers": [
+      "6259-76-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 64.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hydroabietyl alcohol, Dihydroabietyl alcohol",
+    "cas_numbers": [
+      "13393-93-6",
+      "26266-77-3",
+      "1333-89-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hydroquinone monoethyl ether",
+    "cas_numbers": [
+      "622-62-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hydroquinone monomethyl ether",
+    "cas_numbers": [
+      "150-76-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Hydroxycitronellal",
+    "cas_numbers": [
+      "107-75-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isobutyl N-methylanthranylate",
+    "cas_numbers": [
+      "65505-24-0"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isobutyl cinnamate",
+    "cas_numbers": [
+      "122-67-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isocyclocitral",
+    "cas_numbers": [
+      "1335-66-6",
+      "1423-46-7",
+      "67634-07-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isocyclogeraniol",
+    "cas_numbers": [
+      "68527-77-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isoeugenol",
+    "cas_numbers": [
+      "97-54-1",
+      "5932-68-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isoeugenyl acetate",
+    "cas_numbers": [
+      "93-29-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isopentylcyclohexanone",
+    "cas_numbers": [
+      "16587-71-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Isophorone",
+    "cas_numbers": [
+      "78-59-1"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Jasmine absolute (grandiflorum)",
+    "cas_numbers": [
+      "8022-96-6",
+      "8024-43-9",
+      "90045-94-6",
+      "84776-64-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Jasmine absolute (sambac)",
+    "cas_numbers": [
+      "91770-14-8",
+      "1034798-23-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Lemon oil cold pressed",
+    "cas_numbers": [
+      "8008-56-8",
+      "84929-31-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Lime oil expressed",
+    "cas_numbers": [
+      "8008-26-2",
+      "90063-52-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Limonene",
+    "cas_numbers": [
+      "138-86-3",
+      "7705-14-8",
+      "5989-27-5",
+      "5989-54-8"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "29",
+    "publication_year": "1995",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Linalool",
+    "cas_numbers": [
+      "78-70-6",
+      "126-90-9",
+      "126-91-0"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Longifolene",
+    "cas_numbers": [
+      "475-20-7",
+      "16846-09-6",
+      "19067-29-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Massoia bark oil",
+    "cas_numbers": [
+      "85085-26-3"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Massoia lactone",
+    "cas_numbers": [
+      "54814-64-1",
+      "51154-96-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "48",
+    "publication_year": "2015",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Melissa oil (genuine Melissa officinalis L.)",
+    "cas_numbers": [
+      "8014-71-9",
+      "84082-61-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Menthadiene-7-methyl formate",
+    "cas_numbers": [
+      "68683-20-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methoxy dicyclopentadiene carboxaldehyde",
+    "cas_numbers": [
+      "86803-90-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methoxycyclododecane",
+    "cas_numbers": [
+      "2986-54-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 0.18,
+    "cat12_status": "RESTRICTED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl N-formylanthranilate",
+    "cas_numbers": [
+      "41270-80-8"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl N-methylanthranilate",
+    "cas_numbers": [
+      "85-91-6"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl beta-naphthyl ketone",
+    "cas_numbers": [
+      "93-08-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl crotonate",
+    "cas_numbers": [
+      "623-43-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl eugenol",
+    "cas_numbers": [
+      "93-15-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl heptine carbonate",
+    "cas_numbers": [
+      "111-12-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl ionone, mixed isomers",
+    "cas_numbers": [
+      "1335-46-2",
+      "127-42-4",
+      "127-43-5",
+      "127-51-5",
+      "7779-30-8",
+      "79-89-0",
+      "1335-94-0"
+    ],
+    "ifra_standard_type": null,
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": null,
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl lavender ketone",
+    "cas_numbers": [
+      "67801-33-6",
+      "67633-95-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl methacrylate",
+    "cas_numbers": [
+      "80-62-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl octine carbonate",
+    "cas_numbers": [
+      "111-80-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Methyl vanillyl ether",
+    "cas_numbers": [
+      "5533-03-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Mintlactone",
+    "cas_numbers": [
+      "13341-72-5",
+      "38049-04-6"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "50",
+    "publication_year": "2021",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk KS",
+    "cas_numbers": [
+      "62265-99-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk alpha",
+    "cas_numbers": [
+      "63697-53-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk ambrette",
+    "cas_numbers": [
+      "83-66-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk ketone",
+    "cas_numbers": [
+      "81-14-1"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "45",
+    "publication_year": "2010",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk moskene",
+    "cas_numbers": [
+      "116-66-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk tibetene",
+    "cas_numbers": [
+      "145-39-1"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Musk xylene",
+    "cas_numbers": [
+      "81-15-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Myraldyl acetate",
+    "cas_numbers": [
+      "72403-67-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Nitrobenzene",
+    "cas_numbers": [
+      "98-95-3"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Nootkatone",
+    "cas_numbers": [
+      "4674-50-4"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Oakmoss extracts",
+    "cas_numbers": [
+      "90028-68-5",
+      "68917-10-2",
+      "9000-50-4"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Octahydro-dimethylnaphthalene-2-carbaldehyde (mixed isomers)",
+    "cas_numbers": [
+      "68991-96-8",
+      "68991-97-9",
+      "68738-96-5",
+      "68738-94-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Opoponax",
+    "cas_numbers": [
+      "8021-36-1",
+      "9000-78-6",
+      "93384-32-8"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Perilla aldehyde",
+    "cas_numbers": [
+      "2111-75-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Peru balsam",
+    "cas_numbers": [
+      "8007-00-9"
+    ],
+    "ifra_standard_type": "RESTRICTION / PROHIBITION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Phenoxyacetaldehyde",
+    "cas_numbers": [
+      "2120-70-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Phenyl acetone",
+    "cas_numbers": [
+      "103-79-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Phenyl benzoate",
+    "cas_numbers": [
+      "93-99-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Phenylacetaldehyde",
+    "cas_numbers": [
+      "122-78-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Pinacea derivatives",
+    "cas_numbers": [],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "28",
+    "publication_year": "1994",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Propenylguaethol",
+    "cas_numbers": [
+      "94-86-0",
+      "63477-41-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Pseudo methylionones",
+    "cas_numbers": [
+      "26651-96-7",
+      "72968-25-3",
+      "1117-41-5"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Pseudoionone",
+    "cas_numbers": [
+      "141-10-6"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Quinoline",
+    "cas_numbers": [
+      "91-22-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "45",
+    "publication_year": "2010",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Rose ketones",
+    "cas_numbers": [
+      "23696-85-7",
+      "23726-93-4",
+      "59739-63-8",
+      "43052-87-5",
+      "24720-09-0",
+      "23726-94-5",
+      "23726-92-3",
+      "23726-91-2",
+      "35044-68-9",
+      "57378-68-4",
+      "71048-82-3",
+      "35087-49-1",
+      "39872-57-6",
+      "70266-48-7",
+      "33673-71-1",
+      "87064-19-5"
+    ],
+    "ifra_standard_type": null,
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": null,
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Rue oil",
+    "cas_numbers": [
+      "8014-29-7",
+      "84929-47-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Safrole, Isosafrole and Dihydrosafrole",
+    "cas_numbers": [
+      "94-59-7",
+      "120-58-1",
+      "94-58-6"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "17",
+    "publication_year": "1987",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Santolina oil",
+    "cas_numbers": [
+      "84961-58-0"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Savin oil",
+    "cas_numbers": [
+      "8024-00-8",
+      "90046-04-1",
+      "68916-94-9",
+      "90046-03-0"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "10",
+    "publication_year": "1982",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Sclareol",
+    "cas_numbers": [
+      "515-03-7"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "39",
+    "publication_year": "2005",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Styrax",
+    "cas_numbers": [
+      "8046-19-3",
+      "8024-01-9",
+      "94891-27-7",
+      "94891-28-8",
+      "101227-15-0"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Tagetes oil and absolute",
+    "cas_numbers": [
+      "90131-43-4",
+      "8016-84-0",
+      "91722-29-1",
+      "8016-84-0",
+      "91770-75-1"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Tea leaf absolute",
+    "cas_numbers": [
+      "84650-60-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Tetramethyl bicyclo-2-heptene-2-propionaldehyde",
+    "cas_numbers": [
+      "33885-52-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Thujone",
+    "cas_numbers": [
+      "546-80-5",
+      "471-15-8",
+      "76231-76-0",
+      "1125-12-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 9.5,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Toluene",
+    "cas_numbers": [
+      "108-88-3"
+    ],
+    "ifra_standard_type": "PROHIBITION / SPECIFICATION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "38",
+    "publication_year": "2004",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Treemoss extracts",
+    "cas_numbers": [
+      "90028-67-4",
+      "68648-41-9",
+      "68917-40-8"
+    ],
+    "ifra_standard_type": "RESTRICTION / SPECIFICATION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Verbena oil and absolute (Lippia citriodora Kunth.)",
+    "cas_numbers": [
+      "8024-12-2",
+      "85116-63-8"
+    ],
+    "ifra_standard_type": "RESTRICTION / PROHIBITION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Woody furan",
+    "cas_numbers": [
+      "351343-77-6",
+      "338735-71-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "Ylang ylang extracts",
+    "cas_numbers": [
+      "8006-81-3",
+      "68606-83-7",
+      "83863-30-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha,2,2,3-Tetramethylcyclopent-3-ene-1-butyraldehyde",
+    "cas_numbers": [
+      "65114-03-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Amyl cinnamic alcohol",
+    "cas_numbers": [
+      "101-85-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 79.0,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Amyl cinnamic aldehyde",
+    "cas_numbers": [
+      "122-40-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Amylcinnamicaldehyde diethyl acetal",
+    "cas_numbers": [
+      "60763-41-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Amylcinnamicaldehyde dimethyl acetal",
+    "cas_numbers": [
+      "91-87-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Bisabolol",
+    "cas_numbers": [
+      "515-69-5",
+      "23089-26-1",
+      "23178-88-3",
+      "78148-59-1",
+      "76738-75-5",
+      "72691-24-8"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Butylcinnamaldehyde",
+    "cas_numbers": [
+      "7492-44-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Cyclohexylidene benzeneacetonitrile",
+    "cas_numbers": [
+      "10461-98-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Hexyl cinnamic aldehyde",
+    "cas_numbers": [
+      "101-86-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Hexylidene cyclopentanone",
+    "cas_numbers": [
+      "17373-89-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Methyl cinnamic aldehyde",
+    "cas_numbers": [
+      "101-39-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "alpha-Methyl-1,3-benzodioxole-5-propionaldehyde (MMDHCA)",
+    "cas_numbers": [
+      "1205-17-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis,trans-4-(Isopropyl)cyclohexanemethanol",
+    "cas_numbers": [
+      "5502-75-0",
+      "13828-37-0",
+      "13674-19-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis-3-Heptenyl acetate",
+    "cas_numbers": [
+      "1576-78-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis-3-Hexenyl isovalerate",
+    "cas_numbers": [
+      "35154-45-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis-3-Hexenyl methyl carbonate",
+    "cas_numbers": [
+      "67633-96-9"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis-3-Nonenyl acetate",
+    "cas_numbers": [
+      "13049-88-2"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "cis-and trans-Asarone",
+    "cas_numbers": [
+      "494-40-6",
+      "2883-98-9",
+      "5273-86-9"
+    ],
+    "ifra_standard_type": "PROHIBITION / RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "o,m,p-Tolualdehydes and their mixtures",
+    "cas_numbers": [
+      "529-20-4",
+      "620-23-5",
+      "104-87-0",
+      "1334-78-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": null,
+    "cat12_status": "NEEDS_REVIEW",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "o-Methoxycinnamaldehyde",
+    "cas_numbers": [
+      "1504-74-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Cresol",
+    "cas_numbers": [
+      "106-44-5",
+      "1319-77-3"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Ethylbenzaldehyde",
+    "cas_numbers": [
+      "4748-78-1"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Isobutyl-alpha-methyl hydrocinnamaldehyde",
+    "cas_numbers": [
+      "6658-48-6"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Isopropylbenzyl alcohol",
+    "cas_numbers": [
+      "536-60-7"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Methoxybenzaldehyde",
+    "cas_numbers": [
+      "123-11-5"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "51",
+    "publication_year": "2023",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Methylhydrocinnamic aldehyde",
+    "cas_numbers": [
+      "5406-12-2"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "43",
+    "publication_year": "2008",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Methyltetrahydroquinoline",
+    "cas_numbers": [
+      "91-61-2"
+    ],
+    "ifra_standard_type": "SPECIFICATION",
+    "ifraCat12": null,
+    "cat12_status": "SPECIFICATION_ONLY",
+    "amendment": "44",
+    "publication_year": "2009",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-Tolyl alcohol",
+    "cas_numbers": [
+      "589-18-4"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-tert-Butyl-α-methylhydrocinnamic aldehyde (p-BMHCA)",
+    "cas_numbers": [
+      "80-54-6"
+    ],
+    "ifra_standard_type": "RESTRICTION / PROHIBITION",
+    "ifraCat12": 100.0,
+    "cat12_status": "NO_RESTRICTION_IMPLIED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-tert-Butyldihydrocinnamaldehyde",
+    "cas_numbers": [
+      "18127-01-0"
+    ],
+    "ifra_standard_type": "RESTRICTION",
+    "ifraCat12": 6.9,
+    "cat12_status": "RESTRICTED",
+    "amendment": "49",
+    "publication_year": "2020",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "p-tert-Butylphenol",
+    "cas_numbers": [
+      "98-54-4"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "trans-2-Heptenal",
+    "cas_numbers": [
+      "18829-55-5"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "trans-2-Hexenal diethyl acetal",
+    "cas_numbers": [
+      "67746-30-9"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "trans-2-Hexenal dimethyl acetal",
+    "cas_numbers": [
+      "18318-83-7"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  },
+  {
+    "name": "α-Methyl anisylidene acetone",
+    "cas_numbers": [
+      "104-27-8"
+    ],
+    "ifra_standard_type": "PROHIBITION",
+    "ifraCat12": 0.0,
+    "cat12_status": "PROHIBITED",
+    "amendment": "40",
+    "publication_year": "2006",
+    "source": "IFRA 51st Amendment official PDF - extracted 2026-08-22"
+  }
+]
